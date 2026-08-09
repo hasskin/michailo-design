@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Myhailo Lyhohliad — Interior Design Studio | Innenarchitektur & 3D-Visualisierung</title>
+<meta name="description" content="Innenarchitektur, fotorealistische 3D-Visualisierung und Ausführungsplanung: Wohnräume, Wellness- und Poolanlagen, Küchen, Bäder, Messestände und Produktvisualisierung. Myhailo Lyhohliad — Interior Design Studio.">
+<meta property="og:title" content="Myhailo Lyhohliad — Interior Design Studio">
+<meta property="og:description" content="Innenarchitektur & fotorealistische 3D-Visualisierung — Räume entstehen zweimal.">
+<meta property="og:image" content="img/hero/hero1.jpg">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;400;600;700&family=Jost:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='-8%20-8%20168%20171'%3E%3Cpath%20fill='%2307423E'%20d='M76.24,144.32%20L76.24,155.06%20L0.00,111.92%20L0.00,16.32%20L76.22,59.30%20L76.22,69.91%20L8.59,31.83%20L8.59,105.93%20L76.24,144.32%20Z'/%3E%3Cpath%20fill='%2307423E'%20d='M114.83,48.21%20L114.83,90.10%20L143.24,106.18%20L143.24,32.13%20L114.83,48.21%20Z'/%3E%3Cpath%20fill='%23037F7C'%20d='M76.22,59.30%20L151.82,16.59%20L151.82,101.58%20L143.24,106.18%20L143.24,32.13%20L76.22,69.91%20L76.22,59.30%20Z'/%3E%3Cpath%20fill='%23037F7C'%20d='M76.24,155.06%20L76.24,144.32%20L104.55,128.38%20L104.55,139.07%20L76.24,155.06%20Z'/%3E%3Cpath%20fill='%2319D8C5'%20d='M8.59,105.93%20L36.97,89.50%20L104.55,128.37%20L76.24,144.32%20L8.59,105.93%20Z'/%3E%3Cpath%20fill='%23037F7C'%20d='M36.99,47.84%20L36.99,89.48%20L8.59,105.93%20L8.59,31.83%20L36.99,47.84%20Z'/%3E%3Cpath%20fill='%2319D8C5'%20d='M0.00,16.32%20L27.92,0.00%20L76.17,27.20%20L123.44,0.54%20L151.83,16.59%20L76.22,59.30%20L0.00,16.32%20Z'/%3E%3C/svg%3E">
+<style>
+:root{
+  --ink:#081210;
+  --panel:#0C1D1B;
+  --line:#173430;
+  --deep:#07423E;
+  --teal:#037F7C;
+  --mint:#19D8C5;
+  --paper:#F0EDE6;
+  --paper-ink:#0B2422;
+  --txt:#B7C6C3;
+  --hdg:#EDF4F3;
+  --disp:'Josefin Sans',sans-serif;
+  --body:'Jost',sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--ink);color:var(--txt);font-family:var(--body);font-weight:300;font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:var(--disp);color:var(--hdg);text-transform:uppercase;line-height:1.12}
+.wrap{max-width:1240px;margin:0 auto;padding:0 28px}
+.eyebrow{font-family:var(--body);font-weight:500;font-size:12.5px;letter-spacing:.32em;text-transform:uppercase;color:var(--mint);display:flex;align-items:center;gap:14px}
+.eyebrow::before{content:"";width:34px;height:1px;background:var(--mint);transform:skewY(-30deg)}
+section{padding:110px 0}
+
+/* ---------- header ---------- */
+header{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .3s,border-color .3s,padding .3s;border-bottom:1px solid transparent;padding:18px 0}
+header.solid{background:rgba(8,18,16,.92);backdrop-filter:blur(12px);border-color:var(--line);padding:10px 0}
+.hrow{display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:14px}
+.brand svg{width:40px;height:41px;flex:none}
+.brand b{font-family:var(--disp);font-weight:600;font-size:15px;letter-spacing:.14em;color:var(--hdg);text-transform:uppercase;line-height:1.25;display:block}
+.brand span{display:block;font-family:var(--body);font-weight:400;font-size:10.5px;letter-spacing:.3em;color:var(--teal);text-transform:uppercase}
+nav{display:flex;gap:34px}
+nav a{font-family:var(--body);font-weight:400;font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--txt);position:relative;padding:4px 0}
+nav a::after{content:"";position:absolute;left:0;bottom:0;width:0;height:1px;background:var(--mint);transition:width .25s}
+nav a:hover::after{width:100%}
+nav a:hover{color:var(--hdg)}
+.burger{display:none;background:none;border:1px solid var(--line);color:var(--hdg);width:44px;height:44px;border-radius:0;cursor:pointer;font-size:20px;line-height:1}
+
+/* ---------- hero ---------- */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden;padding:130px 0 9vh}
+.hero-slides{position:absolute;inset:0}
+.hero-slides .slide{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transition:opacity 1.6s ease}
+.hero-slides .slide.on{opacity:1;animation:kb 9s ease-out forwards}
+@keyframes kb{from{transform:scale(1.06)}to{transform:scale(1)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(200deg,rgba(8,18,16,.18) 0%,rgba(8,18,16,.55) 55%,rgba(8,18,16,.94) 100%)}
+.hero .wrap{position:relative;z-index:2;width:100%}
+.hero h1{font-size:clamp(40px,6.6vw,86px);font-weight:700;letter-spacing:.015em;margin:26px 0 22px;max-width:13ch}
+.hero h1 em{font-style:normal;color:var(--mint)}
+.hero p.lead{max-width:560px;font-size:19px;color:#D5DEDC}
+.cta-row{display:flex;gap:18px;margin-top:40px;flex-wrap:wrap}
+.btn{font-family:var(--body);font-weight:500;font-size:14px;letter-spacing:.18em;text-transform:uppercase;padding:17px 34px;border:1px solid var(--mint);transition:.25s;cursor:pointer;display:inline-block}
+.btn.fill{background:var(--mint);color:#052622}
+.btn.fill:hover{background:transparent;color:var(--mint)}
+.btn.ghost{color:var(--hdg);border-color:rgba(237,244,243,.4)}
+.btn.ghost:hover{border-color:var(--mint);color:var(--mint)}
+.hero-mark{position:absolute;right:4vw;top:16vh;z-index:2;width:min(24vw,300px);opacity:.9;pointer-events:none}
+.hero-mark path{fill:none;stroke:var(--mint);stroke-width:1.1}
+.hero-meta{position:relative;z-index:2;margin-top:9vh;display:flex;gap:34px;flex-wrap:wrap;font-size:12.5px;letter-spacing:.24em;text-transform:uppercase;color:#8FA5A1;font-weight:400}
+.hero-meta span{display:flex;align-items:center;gap:10px}
+.hero-meta span::before{content:"";width:6px;height:6px;background:var(--teal);transform:rotate(45deg) skew(-8deg,-8deg)}
+
+/* ---------- leistungen ---------- */
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:30px;margin-bottom:64px;flex-wrap:wrap}
+.sec-head h2{font-size:clamp(30px,4vw,52px);font-weight:600;letter-spacing:.02em;margin-top:18px}
+.sec-head .side{max-width:380px;font-size:16px;color:#9AAeAB}
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+.svc{background:var(--ink);padding:42px 36px 46px;position:relative;overflow:hidden;transition:background .3s}
+.svc:hover{background:var(--panel)}
+.svc svg.icon{width:44px;height:44px;stroke:var(--mint);fill:none;stroke-width:1.3;margin-bottom:26px}
+.svc h3{font-size:18px;font-weight:600;letter-spacing:.08em;margin-bottom:14px}
+.svc p{font-size:15.5px;color:#93A7A4}
+.svc::after{content:"";position:absolute;right:-30px;top:-30px;width:60px;height:60px;background:var(--deep);opacity:0;transform:rotate(45deg);transition:opacity .3s}
+.svc:hover::after{opacity:.55}
+
+/* ---------- projekte ---------- */
+#projekte{background:var(--panel);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:48px}
+.chip{font-family:var(--body);font-weight:400;font-size:13.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--txt);background:none;border:1px solid var(--line);padding:11px 20px;cursor:pointer;transition:.22s}
+.chip:hover{border-color:var(--teal);color:var(--hdg)}
+.chip.on{background:var(--mint);border-color:var(--mint);color:#052622;font-weight:500}
+.pgrid{columns:3;column-gap:22px}
+.card{break-inside:avoid;margin-bottom:22px;cursor:pointer;position:relative;display:block;width:100%;border:none;background:none;padding:0;text-align:left;color:inherit;font:inherit}
+.card .imgbox{position:relative;overflow:hidden;background:var(--deep)}
+.card img{width:100%;transition:transform .6s ease,opacity .4s;display:block}
+.card:hover img{transform:scale(1.045)}
+.card .imgbox::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(8,18,16,.72),transparent 55%);opacity:.9;transition:opacity .3s}
+.card .cap{position:absolute;left:0;right:0;bottom:0;padding:20px 22px;z-index:2}
+.card .cap h3{font-size:17px;font-weight:600;letter-spacing:.06em;margin-bottom:5px}
+.card .cap small{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--mint);font-weight:400}
+.card .n{position:absolute;top:14px;right:14px;z-index:2;font-size:12px;letter-spacing:.1em;color:#DFEAE8;background:rgba(8,18,16,.55);padding:5px 11px;backdrop-filter:blur(4px)}
+.card.hide{display:none}
+.card:focus-visible{outline:2px solid var(--mint);outline-offset:3px}
+
+/* ---------- ablauf (light band) ---------- */
+#ablauf{background:var(--paper);color:#3D5451}
+#ablauf .eyebrow{color:var(--teal)}
+#ablauf .eyebrow::before{background:var(--teal)}
+#ablauf h2,#ablauf h3{color:var(--paper-ink)}
+#ablauf .sec-head .side{color:#5E7570}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;counter-reset:step}
+.step{position:relative;padding:38px 30px 8px 0;border-top:2px solid #CFE5E1}
+.step::before{counter-increment:step;content:"0" counter(step);position:absolute;top:-2px;left:0;transform:translateY(-100%);padding-bottom:12px;font-family:var(--disp);font-weight:700;font-size:15px;letter-spacing:.18em;color:var(--teal)}
+.step::after{content:"";position:absolute;top:-6px;left:0;width:10px;height:10px;background:var(--mint);transform:rotate(45deg) skew(-8deg,-8deg)}
+.step h3{font-size:16.5px;font-weight:600;letter-spacing:.08em;margin-bottom:12px}
+.step p{font-size:15px;color:#5E7570}
+.steps-note{margin-top:64px;font-size:16px;max-width:640px;color:#5E7570}
+.steps-note b{color:var(--paper-ink);font-weight:500}
+
+/* ---------- ueber ---------- */
+.about{display:grid;grid-template-columns:1.15fr .85fr;gap:70px;align-items:center}
+.about-img{position:relative}
+.about-img img{width:100%;object-fit:cover;aspect-ratio:4/4.6}
+.about-img::after{content:"";position:absolute;left:-16px;bottom:-16px;width:100%;height:100%;border:1px solid var(--teal);z-index:-1;transform:skewY(-2deg)}
+.about h2{font-size:clamp(28px,3.4vw,44px);font-weight:600;margin:18px 0 26px}
+.about p{margin-bottom:18px;color:#A5B8B5}
+.about p b{color:var(--hdg);font-weight:500}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line);margin-top:36px}
+.fact{background:var(--ink);padding:22px 24px}
+.fact b{display:block;font-family:var(--disp);font-weight:600;font-size:15px;letter-spacing:.1em;color:var(--mint);text-transform:uppercase;margin-bottom:6px}
+.fact span{font-size:14.5px;color:#93A7A4}
+
+/* ---------- kontakt ---------- */
+#kontakt{background:
+  linear-gradient(rgba(8,18,16,.86),rgba(8,18,16,.94)),
+  url('img/hero/hero2.jpg') center/cover;border-top:1px solid var(--line)}
+#kontakt .inner{max-width:760px;margin:0 auto;text-align:center;padding:40px 0}
+#kontakt h2{font-size:clamp(34px,5vw,64px);font-weight:700;margin:22px 0 18px}
+#kontakt h2 em{font-style:normal;color:var(--mint)}
+#kontakt p{max-width:520px;margin:0 auto 42px;color:#B9C8C5}
+#kontakt .eyebrow{justify-content:center}
+#kontakt .eyebrow::after{content:"";width:34px;height:1px;background:var(--mint);transform:skewY(30deg)}
+.contact-lines{margin-top:46px;display:flex;justify-content:center;gap:50px;flex-wrap:wrap;font-size:15px;letter-spacing:.06em}
+.contact-lines a{color:var(--hdg);border-bottom:1px solid var(--teal);padding-bottom:3px;transition:.2s}
+.contact-lines a:hover{color:var(--mint);border-color:var(--mint)}
+
+/* ---------- footer ---------- */
+footer{border-top:1px solid var(--line);padding:34px 0;font-size:13px;letter-spacing:.08em;color:#6C8380}
+footer .row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+footer .m{display:flex;align-items:center;gap:10px}
+footer svg{width:22px;height:23px;opacity:.8}
+
+/* ---------- lightbox ---------- */
+.lb{position:fixed;inset:0;z-index:100;background:rgba(5,12,11,.96);display:none;align-items:center;justify-content:center}
+.lb.open{display:flex}
+.lb img{max-width:92vw;max-height:84vh;object-fit:contain;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+.lb .lb-cap{position:absolute;left:0;right:0;bottom:26px;text-align:center;font-size:13.5px;letter-spacing:.18em;text-transform:uppercase;color:#9FB3B0}
+.lb .lb-cap b{color:var(--mint);font-weight:500}
+.lb button{position:absolute;background:none;border:1px solid var(--line);color:var(--hdg);width:52px;height:52px;cursor:pointer;font-size:20px;transition:.2s;display:flex;align-items:center;justify-content:center}
+.lb button:hover{border-color:var(--mint);color:var(--mint)}
+.lb .x{top:24px;right:24px}
+.lb .prev{left:20px;top:50%;transform:translateY(-50%)}
+.lb .next{right:20px;top:50%;transform:translateY(-50%)}
+
+/* ---------- reveal ---------- */
+html.js body:not(.no-reveal) .reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+html.js body:not(.no-reveal) .reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  .reveal{opacity:1!important;transform:none!important;transition:none!important}
+  .hero-slides .slide.on{animation:none}
+  html{scroll-behavior:auto}
+}
+
+/* ---------- responsive ---------- */
+@media(max-width:1024px){
+  .pgrid{columns:2}
+  .svc-grid{grid-template-columns:1fr 1fr}
+  .steps{grid-template-columns:1fr 1fr;gap:56px 40px}
+  .about{grid-template-columns:1fr;gap:54px}
+  .hero-mark{display:none}
+}
+@media(max-width:700px){
+  section{padding:76px 0}
+  .pgrid{columns:1}
+  .svc-grid{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr;gap:56px}
+  nav{position:fixed;top:0;right:0;bottom:0;width:min(78vw,320px);background:var(--panel);border-left:1px solid var(--line);flex-direction:column;padding:110px 36px;gap:26px;transform:translateX(100%);transition:transform .3s}
+  nav.open{transform:none}
+  .burger{display:block;position:relative;z-index:60}
+  .brand span{display:none}
+  .hero h1{max-width:none}
+  .contact-lines{flex-direction:column;gap:22px;align-items:center}
+}
+</style>
+</head>
+<body>
+
+<header id="hd">
+  <div class="wrap hrow">
+    <a class="brand" href="#top" aria-label="Nach oben">
+      <svg viewBox="-4 -4 160 163" aria-hidden="true">
+        <path fill="#07423E" d="M76.24,144.32 L76.24,155.06 L0,111.92 L0,16.32 L76.22,59.30 L76.22,69.91 L8.59,31.83 L8.59,105.93 Z"/>
+        <path fill="#07423E" d="M114.83,48.21 L114.83,90.10 L143.24,106.18 L143.24,32.13 Z"/>
+        <path fill="#037F7C" d="M76.22,59.30 L151.82,16.59 L151.82,101.58 L143.24,106.18 L143.24,32.13 L76.22,69.91 Z"/>
+        <path fill="#037F7C" d="M76.24,155.06 L76.24,144.32 L104.55,128.38 L104.55,139.07 Z"/>
+        <path fill="#19D8C5" d="M8.59,105.93 L36.97,89.50 L104.55,128.37 L76.24,144.32 Z"/>
+        <path fill="#037F7C" d="M36.99,47.84 L36.99,89.48 L8.59,105.93 L8.59,31.83 Z"/>
+        <path fill="#19D8C5" d="M0,16.32 L27.92,0 L76.17,27.20 L123.44,0.54 L151.83,16.59 L76.22,59.30 Z"/>
+      </svg>
+      <b>Myhailo Lyhohliad<span>Interior Design Studio</span></b>
+    </a>
+    <button class="burger" id="burger" aria-label="Menü" aria-expanded="false">☰</button>
+    <nav id="nav">
+      <a href="#leistungen">Leistungen</a>
+      <a href="#projekte">Projekte</a>
+      <a href="#ablauf">Ablauf</a>
+      <a href="#ueber">Über</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ============ HERO ============ -->
+<div class="hero" id="hero">
+  <div class="hero-slides" aria-hidden="true">
+    <div class="slide on" style="background-image:url('img/hero/hero1.jpg')"></div>
+    <div class="slide" style="background-image:url('img/hero/hero2.jpg')"></div>
+    <div class="slide" style="background-image:url('img/hero/hero3.jpg')"></div>
+    <div class="slide" style="background-image:url('img/hero/hero4.jpg')"></div>
+  </div>
+  <svg class="hero-mark" id="mark" viewBox="-4 -4 160 163" aria-hidden="true">
+    <path d="M76.24,144.32 L76.24,155.06 L0,111.92 L0,16.32 L76.22,59.30 L76.22,69.91 L8.59,31.83 L8.59,105.93 Z"/>
+    <path d="M114.83,48.21 L114.83,90.10 L143.24,106.18 L143.24,32.13 Z"/>
+    <path d="M76.22,59.30 L151.82,16.59 L151.82,101.58 L143.24,106.18 L143.24,32.13 L76.22,69.91 Z"/>
+    <path d="M76.24,155.06 L76.24,144.32 L104.55,128.38 L104.55,139.07 Z"/>
+    <path d="M8.59,105.93 L36.97,89.50 L104.55,128.37 L76.24,144.32 Z"/>
+    <path d="M36.99,47.84 L36.99,89.48 L8.59,105.93 L8.59,31.83 Z"/>
+    <path d="M0,16.32 L27.92,0 L76.17,27.20 L123.44,0.54 L151.83,16.59 L76.22,59.30 Z"/>
+  </svg>
+  <div class="wrap">
+    <p class="eyebrow">Interior Design Studio</p>
+    <h1>Räume entstehen <em>zweimal</em>.</h1>
+    <p class="lead">Erst als fotorealistische Visualisierung — dann in der Realität.
+    Innenarchitektur, 3D-Visualisierung und Ausführungsplanung aus einer Hand.</p>
+    <div class="cta-row">
+      <a class="btn fill" href="#projekte">Projekte ansehen</a>
+      <a class="btn ghost" href="#kontakt">Kontakt aufnehmen</a>
+    </div>
+    <div class="hero-meta">
+      <span>Wohnen</span><span>Wellness &amp; Pool</span><span>Küche &amp; Bad</span><span>Exterieur</span><span>Gewerbe &amp; Produkt</span>
+    </div>
+  </div>
+</div>
+
+<!-- ============ LEISTUNGEN ============ -->
+<section id="leistungen">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <p class="eyebrow">Leistungen</p>
+        <h2>Vom Konzept<br>bis zur Umsetzung</h2>
+      </div>
+      <p class="side">Jedes Projekt beginnt mit einem Raum und einer Idee — und endet mit Plänen und Bildern, mit denen sich sicher entscheiden, bauen und verkaufen lässt.</p>
+    </div>
+    <div class="svc-grid">
+      <div class="svc reveal">
+        <svg class="icon" viewBox="0 0 44 44"><path d="M4 18 22 8l18 10-18 10L4 18Zm0 0v14l18 10 18-10V18M22 28v14"/></svg>
+        <h3>Innenarchitektur &amp; Raumkonzept</h3>
+        <p>Grundriss, Zonierung, Material- und Lichtkonzept — Räume, die zum Alltag ihrer Bewohner passen.</p>
+      </div>
+      <div class="svc reveal">
+        <svg class="icon" viewBox="0 0 44 44"><rect x="6" y="8" width="32" height="22"/><path d="M6 24l9-8 8 7 6-5 9 8M14 38h16M22 30v8"/></svg>
+        <h3>3D-Visualisierung &amp; Rendering</h3>
+        <p>Fotorealistische Innen- und Außenvisualisierungen — für Entscheidungen ohne Überraschungen und überzeugende Präsentationen.</p>
+      </div>
+      <div class="svc reveal">
+        <svg class="icon" viewBox="0 0 44 44"><path d="M8 36V8h28M14 30V14h16M20 24v-4h4"/></svg>
+        <h3>CAD- &amp; Ausführungsplanung</h3>
+        <p>Technische Pläne und Detailzeichnungen, mit denen Handwerker und Baufirmen direkt arbeiten können.</p>
+      </div>
+      <div class="svc reveal">
+        <svg class="icon" viewBox="0 0 44 44"><rect x="8" y="14" width="28" height="16"/><path d="M8 22h28M14 30v6h16v-6M18 8h8v6h-8z"/></svg>
+        <h3>Produktvisualisierung</h3>
+        <p>Möbel und Produkte als Renderings in Studioqualität — für Kataloge, Onlineshops und Hersteller-Marketing.</p>
+      </div>
+      <div class="svc reveal">
+        <svg class="icon" viewBox="0 0 44 44"><path d="M4 36h36M8 36V16l14-8 14 8v20M16 36v-10h12v10"/></svg>
+        <h3>Messestand-Design</h3>
+        <p>Vom Konzept über 3D-Modell und Ausführungsplanung bis zur Begleitung vor Ort — wie für Juventa auf der Messe Frankfurt.</p>
+      </div>
+      <div class="svc reveal">
+        <svg class="icon" viewBox="0 0 44 44"><rect x="10" y="6" width="24" height="32"/><path d="M16 14h12M16 20h12M16 26h7M28 38v-6h-6v6"/></svg>
+        <h3>Immobilien-Visualisierung</h3>
+        <p>Exposé-Renderings für Bauträger und Makler — Neubauten überzeugend präsentiert, bevor sie gebaut sind.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROJEKTE ============ -->
+<section id="projekte">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <p class="eyebrow">Projekte</p>
+        <h2>Ausgewählte Arbeiten</h2>
+      </div>
+      <p class="side">Von der Wohnung bis zur Wellnessanlage, vom Rendering bis zum realisierten Messestand — ein Querschnitt aus dem Studio.</p>
+    </div>
+    <div class="filters reveal" role="group" aria-label="Projekte filtern">
+      <button class="chip on" data-f="alle">Alle</button>
+      <button class="chip" data-f="wohnen">Wohnen</button>
+      <button class="chip" data-f="wellness">Wellness &amp; Pool</button>
+      <button class="chip" data-f="kueche-bad">Küche &amp; Bad</button>
+      <button class="chip" data-f="exterieur">Exterieur</button>
+      <button class="chip" data-f="gewerbe">Gewerbe &amp; Produkt</button>
+    </div>
+    <div class="pgrid" id="pgrid"></div>
+  </div>
+</section>
+
+<!-- ============ ABLAUF ============ -->
+<section id="ablauf">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <p class="eyebrow">Ablauf</p>
+        <h2>Vier Schritte zum Raum</h2>
+      </div>
+      <p class="side">Ein klarer Prozess hält Kosten und Termine im Griff — und Sie sehen das Ergebnis, bevor die erste Wand gestrichen ist.</p>
+    </div>
+    <div class="steps">
+      <div class="step reveal">
+        <h3>Briefing &amp; Konzept</h3>
+        <p>Wir klären Anforderungen, Budget und Stil. Grundriss­analyse, Moodboard und erstes Raumkonzept.</p>
+      </div>
+      <div class="step reveal">
+        <h3>Entwurf &amp; 3D-Modell</h3>
+        <p>Der Entwurf wird als präzises 3D-Modell aufgebaut — Möblierung, Materialien und Licht inklusive.</p>
+      </div>
+      <div class="step reveal">
+        <h3>Fotorealistisches Rendering</h3>
+        <p>Sie sehen Ihren Raum wie auf einem Foto und entscheiden Varianten, bevor gebaut wird.</p>
+      </div>
+      <div class="step reveal">
+        <h3>Ausführungsplanung &amp; Begleitung</h3>
+        <p>Technische Pläne für die Umsetzung — auf Wunsch mit Begleitung bis zur Fertigstellung.</p>
+      </div>
+    </div>
+    <p class="steps-note reveal"><b>Auch als Einzelleistung:</b> Sie haben bereits einen Entwurf oder ein reales Produkt? Dann steige ich direkt bei Modellierung, Visualisierung oder Ausführungsplanung ein.</p>
+  </div>
+</section>
+
+<!-- ============ UEBER ============ -->
+<section id="ueber">
+  <div class="wrap about">
+    <div class="reveal">
+      <p class="eyebrow">Über das Studio</p>
+      <h2>Gestalten heißt, genau hinzusehen</h2>
+      <p>Ich bin <b>Myhailo Lyhohliad</b> — Innenarchitekt und 3D-Artist. Seit vielen Jahren gestalte und visualisiere ich Räume: private Wohnungen und Häuser, Wellness- und Poolanlagen, Küchen, Bäder und Kinderzimmer.</p>
+      <p>Neben Wohnprojekten arbeite ich für <b>Unternehmen</b>: Produktvisualisierungen für Möbelhersteller, Messestände, Immobilien-Exposés für Bauunternehmen und technische Visualisierungen nach realen Anlagen — mit Vor-Ort-Aufmaß und CAD-Präzision.</p>
+      <p>Mein Anspruch: Bilder, die sich später im gebauten Raum wiedererkennen lassen — <b>Material, Licht und Proportion stimmen</b>, nicht nur die Perspektive.</p>
+      <div class="facts">
+        <div class="fact"><b>Wohnen &amp; Privat</b><span>Wohnungen, Häuser, Wellnessbereiche — von Konzept bis Detail</span></div>
+        <div class="fact"><b>Business</b><span>Produkt-, Messe- und Immobilien­visualisierung für Firmenkunden</span></div>
+        <div class="fact"><b>Fotorealismus</b><span>Materialtreue Renderings als Entscheidungs- und Verkaufsgrundlage</span></div>
+        <div class="fact"><b>CAD-Präzision</b><span>Ausführungsreife Pläne, auch nach Aufmaß realer Anlagen</span></div>
+      </div>
+    </div>
+    <div class="about-img reveal">
+      <img src="img/wellness/07.jpg" alt="Sauna-Interieur mit indirekter Beleuchtung — Visualisierung von Myhailo Lyhohliad" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<!-- ============ KONTAKT ============ -->
+<section id="kontakt">
+  <div class="wrap inner">
+    <p class="eyebrow">Kontakt</p>
+    <h2>Lassen Sie uns Ihren <em>Raum</em> planen.</h2>
+    <p>Erzählen Sie mir von Ihrem Projekt — eine kurze Nachricht mit Grundriss oder Fotos genügt für eine erste Einschätzung.</p>
+    <div class="cta-row" style="justify-content:center">
+      <a class="btn fill" href="mailto:hallo@lyhohliad-design.de">E-Mail schreiben</a>
+    </div>
+    <div class="contact-lines">
+      <a href="mailto:hallo@lyhohliad-design.de">hallo@lyhohliad-design.de</a>
+      <a href="tel:+490000000000">+49 000 0000000</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap row">
+    <span class="m">
+      <svg viewBox="-4 -4 160 163" aria-hidden="true"><g fill="none" stroke="#19D8C5" stroke-width="3"><path d="M76.24,144.32 L76.24,155.06 L0,111.92 L0,16.32 L76.22,59.30 L76.22,69.91 L8.59,31.83 L8.59,105.93 Z"/><path d="M114.83,48.21 L114.83,90.10 L143.24,106.18 L143.24,32.13 Z"/><path d="M76.22,59.30 L151.82,16.59 L151.82,101.58 L143.24,106.18 L143.24,32.13 L76.22,69.91 Z"/><path d="M8.59,105.93 L36.97,89.50 L104.55,128.37 L76.24,144.32 Z"/><path d="M0,16.32 L27.92,0 L76.17,27.20 L123.44,0.54 L151.83,16.59 L76.22,59.30 Z"/></g></svg>
+      © 2026 Myhailo Lyhohliad · Interior Design Studio
+    </span>
+    <span>Innenarchitektur · 3D-Visualisierung · Ausführungsplanung</span>
+  </div>
+</footer>
+
+<!-- ============ LIGHTBOX ============ -->
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Projektgalerie">
+  <button class="x" aria-label="Schließen">✕</button>
+  <button class="prev" aria-label="Vorheriges Bild">‹</button>
+  <img id="lbimg" src="" alt="">
+  <button class="next" aria-label="Nächstes Bild">›</button>
+  <p class="lb-cap"><b id="lbtitle"></b> — <span id="lbcount"></span></p>
+</div>
+
+<script>
+document.documentElement.classList.add('js');
+// Preview panes render with document.hidden=true — show everything immediately then.
+if (document.hidden) document.body.classList.add('no-reveal');
+
+/* ---------- projects data ---------- */
+const P = [
+ {id:'hallenbad',    t:'Privates Hallenbad',            c:'wellness',   cl:'Wellness & Pool', n:7},
+ {id:'stadtwohnung', t:'Stadtwohnung in Farbe',         c:'wohnen',     cl:'Wohnen',          n:9},
+ {id:'wellness',     t:'Wellnessbereich mit Sauna & Hamam', c:'wellness',cl:'Wellness & Pool', n:8},
+ {id:'monochrom',    t:'Apartment in Monochrom',        c:'wohnen',     cl:'Wohnen',          n:6},
+ {id:'villa',        t:'Moderne Doppelhausanlage',      c:'exterieur',  cl:'Exterieur',       n:4},
+ {id:'kuechen',      t:'Küchen',                        c:'kueche-bad', cl:'Küche & Bad',     n:5},
+ {id:'einfamilienhaus',t:'Einfamilienhaus',             c:'wohnen',     cl:'Wohnen',          n:6},
+ {id:'moebel',       t:'Badmöbel-Kollektion',           c:'gewerbe',    cl:'Produktvisualisierung', n:5},
+ {id:'baeder',       t:'Bäder',                         c:'kueche-bad', cl:'Küche & Bad',     n:5},
+ {id:'messe',        t:'Messestand Juventa · Frankfurt',c:'gewerbe',    cl:'Gewerbe',         n:5},
+ {id:'kinder',       t:'Kinderzimmer',                  c:'wohnen',     cl:'Wohnen',          n:5},
+ {id:'neubau',       t:'Neubau im historischen Umfeld', c:'exterieur',  cl:'Exterieur',       n:3},
+ {id:'bieranlage',   t:'Industrielle Brauanlage',       c:'gewerbe',    cl:'Gewerbe · CAD',   n:4},
+];
+const grid = document.getElementById('pgrid');
+grid.innerHTML = P.map((p,i)=>`
+ <button class="card reveal" data-c="${p.c}" data-i="${i}" aria-label="${p.t} — Galerie öffnen">
+   <span class="imgbox"><img src="img/${p.id}/cover.jpg" alt="${p.t}" loading="lazy">
+   <span class="n">${p.n} Bilder</span>
+   <span class="cap"><h3>${p.t}</h3><small>${p.cl}</small></span></span>
+ </button>`).join('');
+
+/* ---------- filter ---------- */
+document.querySelectorAll('.chip').forEach(ch=>ch.addEventListener('click',()=>{
+  document.querySelectorAll('.chip').forEach(c=>c.classList.remove('on'));
+  ch.classList.add('on');
+  const f = ch.dataset.f;
+  document.querySelectorAll('.card').forEach(card=>{
+    card.classList.toggle('hide', f!=='alle' && card.dataset.c!==f);
+  });
+}));
+
+/* ---------- lightbox ---------- */
+const lb=document.getElementById('lb'), lbimg=document.getElementById('lbimg'),
+      lbt=document.getElementById('lbtitle'), lbc=document.getElementById('lbcount');
+let cur=0, idx=1;
+function show(){
+  const p=P[cur];
+  lbimg.src=`img/${p.id}/${String(idx).padStart(2,'0')}.jpg`;
+  lbimg.alt=`${p.t} — Bild ${idx}`;
+  lbt.textContent=p.t; lbc.textContent=`${idx} / ${p.n}`;
+}
+grid.addEventListener('click',e=>{
+  const card=e.target.closest('.card'); if(!card)return;
+  cur=+card.dataset.i; idx=1; show(); lb.classList.add('open');
+  document.body.style.overflow='hidden';
+});
+function step(d){ const n=P[cur].n; idx=(idx-1+d+n)%n+1; show(); }
+function closeLb(){ lb.classList.remove('open'); document.body.style.overflow=''; }
+lb.querySelector('.x').onclick=closeLb;
+lb.querySelector('.prev').onclick=()=>step(-1);
+lb.querySelector('.next').onclick=()=>step(1);
+lb.addEventListener('click',e=>{ if(e.target===lb) closeLb(); });
+document.addEventListener('keydown',e=>{
+  if(!lb.classList.contains('open'))return;
+  if(e.key==='Escape')closeLb();
+  if(e.key==='ArrowLeft')step(-1);
+  if(e.key==='ArrowRight')step(1);
+});
+let tx=null;
+lb.addEventListener('touchstart',e=>tx=e.touches[0].clientX,{passive:true});
+lb.addEventListener('touchend',e=>{
+  if(tx===null)return;
+  const dx=e.changedTouches[0].clientX-tx;
+  if(Math.abs(dx)>50)step(dx<0?1:-1);
+  tx=null;
+},{passive:true});
+
+/* ---------- hero slideshow ---------- */
+const slides=[...document.querySelectorAll('.hero-slides .slide')];
+let s=0;
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+  setInterval(()=>{
+    slides[s].classList.remove('on');
+    s=(s+1)%slides.length;
+    slides[s].classList.add('on');
+  },8000);
+}
+
+/* ---------- header ---------- */
+const hd=document.getElementById('hd');
+addEventListener('scroll',()=>hd.classList.toggle('solid',scrollY>40),{passive:true});
+hd.classList.toggle('solid',scrollY>40);
+
+/* ---------- mobile nav ---------- */
+const burger=document.getElementById('burger'), nav=document.getElementById('nav');
+burger.addEventListener('click',()=>{
+  const open=nav.classList.toggle('open');
+  burger.setAttribute('aria-expanded',open);
+  burger.textContent=open?'✕':'☰';
+});
+nav.addEventListener('click',e=>{ if(e.target.tagName==='A'){nav.classList.remove('open');burger.textContent='☰';} });
+
+/* ---------- reveal on scroll ---------- */
+if(!document.body.classList.contains('no-reveal')){
+  const io=new IntersectionObserver(es=>es.forEach(en=>{
+    if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}
+  }),{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+}
+
+/* ---------- hero mark line-draw ---------- */
+document.querySelectorAll('#mark path').forEach((p,i)=>{
+  const L=p.getTotalLength();
+  p.style.strokeDasharray=L; p.style.strokeDashoffset=L;
+  p.style.transition=`stroke-dashoffset 1.6s ease ${0.3+i*0.22}s`;
+  requestAnimationFrame(()=>requestAnimationFrame(()=>p.style.strokeDashoffset=0));
+});
+</script>
+</body>
+</html>
